@@ -10,3 +10,5 @@ export const { GET, POST, PUT } = serve({
         syncUserDeletion
     ],
 });
+
+// Note: you can also serve functions directly from the inngest client
